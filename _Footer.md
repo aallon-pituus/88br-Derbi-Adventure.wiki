@@ -1,1 +1,1 @@
-_All content on this site is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/deed.en), unless otherwise noted. By contributing to this wiki, you agree to license your contributions under the same terms._
+_All content on this wiki is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/deed.en), unless otherwise noted. By contributing to this wiki, you agree to license your contributions under the same terms._
